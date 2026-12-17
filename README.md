@@ -1,6 +1,6 @@
 <div align="center">
  
-<img src="./assets/header.svg" width="100%" alt="Aman Shrivastava, AI and Data Science Developer" />
+<img src="./header.svg" width="100%" alt="Aman Shrivastava, AI and Data Science Developer" />
  
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3200&pause=1100&color=7AA2F7&center=true&vCenter=true&width=650&height=45&lines=Building+practical+agentic+AI+applications;Machine+Learning+%2B+LLM+Systems;Turning+ideas+into+intelligent+software" alt="Building practical agentic AI applications" />
  

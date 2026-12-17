@@ -1,6 +1,6 @@
 <div align="center">
  
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:3B4A8C,100:BB9AF7&height=230&section=header&text=Aman%20Shrivastava&fontSize=58&fontColor=FFFFFF&animation=fadeIn&fontAlignY=36&desc=AI%20%26%20Data%20Science%20Developer&descSize=18&descAlignY=58" width="100%" alt="Aman Shrivastava, AI and Data Science Developer" />
+<img src="./assets/header.svg" width="100%" alt="Aman Shrivastava, AI and Data Science Developer" />
  
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3200&pause=1100&color=7AA2F7&center=true&vCenter=true&width=650&height=45&lines=Building+practical+agentic+AI+applications;Machine+Learning+%2B+LLM+Systems;Turning+ideas+into+intelligent+software" alt="Building practical agentic AI applications" />
  
@@ -10,7 +10,7 @@
  
 </div>
  
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:7AA2F7,100:BB9AF7&height=2" width="100%" alt="" />
+---
  
 ## 👋 About me
  
@@ -25,7 +25,7 @@ class AmanShrivastava:
     ships_with = ["Streamlit", "Flask", "FastAPI", "React", "Docker"]
 ```
  
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:7AA2F7,100:BB9AF7&height=2" width="100%" alt="" />
+---
  
 ## 🛠️ Tech stack
  
@@ -54,7 +54,7 @@ class AmanShrivastava:
  
 </div>
  
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:7AA2F7,100:BB9AF7&height=2" width="100%" alt="" />
+---
  
 ## 🚀 Featured projects
  
@@ -109,7 +109,7 @@ class AmanShrivastava:
 </tr>
 </table>
  
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:7AA2F7,100:BB9AF7&height=2" width="100%" alt="" />
+---
  
 ## 📊 GitHub analytics
  
@@ -124,7 +124,7 @@ class AmanShrivastava:
  
 </div>
  
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:7AA2F7,100:BB9AF7&height=2" width="100%" alt="" />
+---
  
 ## 🐍 Contribution snake
  
@@ -135,7 +135,7 @@ class AmanShrivastava:
 </picture>
 </div>
  
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:7AA2F7,100:BB9AF7&height=2" width="100%" alt="" />
+---
  
 ## 📫 Let’s connect
  
@@ -146,8 +146,6 @@ Open a conversation about AI agents, machine learning or LLM systems.
 <a href="https://www.linkedin.com/in/aman0802/"><img src="https://img.shields.io/badge/Message_me_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Message me on LinkedIn" /></a>
  
 **💡 Building intelligent solutions, one project at a time.**
- 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:BB9AF7,50:3B4A8C,100:0D1117&height=130&section=footer" width="100%" alt="" />
  
 </div>
  

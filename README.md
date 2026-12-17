@@ -143,6 +143,25 @@ QubitLab combines React, FastAPI, LangGraph, Qiskit Aer and a server-side LLM ga
 
 ---
 
+### 🛰️ ARES
+
+<img src="./assets/ares.svg" width="100%" alt="Animated autonomous research system project banner">
+
+**An autonomous multi-agent research and evidence system for verified, cited reports.**
+
+ARES coordinates Planner, Researcher, Supervisor and Critic agents through LangGraph. It retrieves and verifies evidence, applies nine categories of operational and ethical guardrails, supports human approvals, tracks costs and tokens, and generates publication-quality reports with deterministic citations.
+
+<p>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
+<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white">
+<img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square">
+<img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white">
+</p>
+
+<a href="https://github.com/0825aman/ARES"><img src="https://img.shields.io/badge/Explore_Project-06B6D4?style=for-the-badge&logo=github&logoColor=white" alt="ARES repository"></a>
+
+---
+
 ### 📬 Gmail Orchestrate Agent
 
 <img src="./assets/gmail-agent.svg" width="100%" alt="Animated Gmail agent project banner">
@@ -198,7 +217,7 @@ NutriAgent collects personal health and diet information, generates tailored dai
 - [GitHub Copilot fundamentals](https://github.com/0825aman/skills-getting-started-with-github-copilot)
 - [Copilot Spaces knowledge sharing](https://github.com/0825aman/skills-scale-institutional-knowledge-using-copilot-spaces)
 - [FDP Agentic AI Project](https://github.com/0825aman/FDP-Agentic-AI-Project)
-- `ARES`, `IBM-AI-Steer-360`, `Flask_1`, and `Drishti-Birthday` are private repositories.
+- `IBM-AI-Steer-360`, `Flask_1`, and `Drishti-Birthday` are private repositories.
 
 </details>
 

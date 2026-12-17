@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="180" viewBox="0 0 900 180">
+  <style>
+    .radar{animation:radar 5s linear infinite;transform-origin:790px 90px}
+    .pulse{animation:pulse 2.4s ease-in-out infinite}
+    .data{animation:data 3s ease-in-out infinite}
+    @keyframes radar{to{transform:rotate(360deg)}}
+    @keyframes pulse{50%{opacity:.35}}
+    @keyframes data{50%{transform:translateY(-7px)}}
+  </style>
+  <rect width="900" height="180" rx="16" fill="#071827"/>
+  <circle cx="790" cy="90" r="62" fill="#0A3047" stroke="#22D3EE" stroke-width="2" opacity=".9"/>
+  <circle cx="790" cy="90" r="38" fill="none" stroke="#67E8F9" stroke-width="1" opacity=".45"/>
+  <g class="radar">
+    <path d="M790 90L790 28A62 62 0 0 1 852 90Z" fill="#22D3EE" opacity=".24"/>
+    <circle cx="790" cy="28" r="5" fill="#67E8F9"/>
+  </g>
+  <circle class="pulse" cx="790" cy="90" r="11" fill="#22D3EE"/>
+  <g class="data" fill="#67E8F9">
+    <rect x="62" y="128" width="48" height="4" rx="2"/>
+    <rect x="118" y="128" width="78" height="4" rx="2" opacity=".75"/>
+    <rect x="204" y="128" width="36" height="4" rx="2" opacity=".55"/>
+  </g>
+  <text x="55" y="76" font-family="Arial" font-size="38" font-weight="700" fill="#ECFEFF">ARES</text>
+  <text x="58" y="112" font-family="Arial" font-size="17" fill="#67E8F9">Evidence • 4 agents • citations • human approval</text>
+</svg>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="180" viewBox="0 0 900 180">
+  <style>.q{animation:quantum 4s linear infinite;transform-origin:790px 90px}.wave{animation:wave 2.5s ease-in-out infinite}@keyframes quantum{to{transform:rotate(360deg)}}@keyframes wave{50%{opacity:.25}}</style>
+  <rect width="900" height="180" rx="16" fill="#100A2B"/><g fill="none" stroke="#A970FF" opacity=".25"><ellipse cx="790" cy="90" rx="64" ry="28"/><ellipse cx="790" cy="90" rx="28" ry="64"/></g>
+  <g class="q"><circle cx="790" cy="26" r="9" fill="#C7A4FF"/><circle cx="790" cy="154" r="5" fill="#7C3AED"/></g><circle class="wave" cx="790" cy="90" r="18" fill="#8B5CF6"/>
+  <text x="55" y="76" font-family="Arial" font-size="38" font-weight="700" fill="#F5F3FF">QubitLab</text><text x="58" y="112" font-family="Arial" font-size="17" fill="#C4B5FD">Quantum circuits • Qiskit • LangGraph • agentic AI</text>
+</svg>

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="180" viewBox="0 0 900 180">
+  <style>.mail{animation:mail 3s ease-in-out infinite}.dot{animation:dot 1.8s steps(3) infinite}@keyframes mail{50%{transform:translateX(10px)}}@keyframes dot{50%{opacity:.25}}</style>
+  <rect width="900" height="180" rx="16" fill="#24120F"/><text x="55" y="76" font-family="Arial" font-size="38" font-weight="700" fill="#FFF7F5">Gmail Agent</text><text x="58" y="112" font-family="Arial" font-size="17" fill="#FDB4A8">List • read • send • delete by natural language</text>
+  <g class="mail" transform="translate(0 0)"><rect x="742" y="48" width="110" height="72" rx="10" fill="#FFF" opacity=".95"/><path d="M742 52L797 94L852 52" fill="none" stroke="#EA4335" stroke-width="7"/></g><circle class="dot" cx="770" cy="150" r="5" fill="#EA4335"/>
+</svg>

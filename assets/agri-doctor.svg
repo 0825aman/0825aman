@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="180" viewBox="0 0 900 180">
+  <style>.scan{animation:scan 4s ease-in-out infinite}.leaf{animation:leaf 3s ease-in-out infinite;transform-origin:790px 145px}@keyframes scan{50%{transform:translateX(58px)}}@keyframes leaf{50%{transform:rotate(8deg)}}</style>
+  <rect width="900" height="180" rx="16" fill="#112316"/><circle cx="790" cy="90" r="70" fill="#1B3D23"/>
+  <g class="leaf" fill="#70C47A"><ellipse cx="790" cy="118" rx="27" ry="49"/><path d="M790 68V150" stroke="#D7F5D7" stroke-width="3"/></g>
+  <text x="55" y="76" font-family="Arial" font-size="38" font-weight="700" fill="#F0FFF2">Agri Doctor</text><text x="58" y="112" font-family="Arial" font-size="17" fill="#A7D8A3">Image diagnosis • two agents • farmer advice</text>
+  <rect x="58" y="135" width="420" height="3" fill="#70C47A" opacity=".5"/><rect class="scan" x="58" y="130" width="95" height="13" rx="6" fill="#A7F3D0" opacity=".55"/>
+</svg>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="180" viewBox="0 0 900 180">
+  <style>.card{animation:move 5s ease-in-out infinite}.card2{animation-delay:-1.2s}.card3{animation-delay:-2.4s}@keyframes move{0%,100%{transform:translateX(-8px)}50%{transform:translateX(10px)}} </style>
+  <rect width="900" height="180" rx="16" fill="#16090A"/><rect x="0" y="0" width="900" height="8" fill="#E50914"/>
+  <text x="55" y="72" font-family="Arial" font-size="35" font-weight="700" fill="#FFFFFF">Recommendation Intelligence</text><text x="58" y="108" font-family="Arial" font-size="17" fill="#FFB4B4">Content • Collaborative • SVD • ML Ranking</text>
+  <g fill="#E50914"><rect class="card" x="720" y="38" width="52" height="90" rx="8"/><rect class="card card2" x="782" y="38" width="52" height="90" rx="8" opacity=".85"/><rect class="card card3" x="844" y="38" width="52" height="90" rx="8" opacity=".65"/></g>
+</svg>

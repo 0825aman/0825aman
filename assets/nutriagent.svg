@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="180" viewBox="0 0 900 180">
+  <style>.orb{animation:orb 4s ease-in-out infinite}.bubble{animation:bubble 3s ease-in-out infinite}@keyframes orb{50%{transform:scale(.82)}}@keyframes bubble{50%{transform:translateY(-12px)}} </style>
+  <rect width="900" height="180" rx="16" fill="#25170A"/><text x="55" y="76" font-family="Arial" font-size="38" font-weight="700" fill="#FFF7ED">NutriAgent</text><text x="58" y="112" font-family="Arial" font-size="17" fill="#FDBA74">Personal meals • Groq • Qwen • safety guardrails</text>
+  <g class="orb" transform="translate(790 90)"><circle r="56" fill="#F97316" opacity=".18"/><circle r="36" fill="#FB923C"/><path d="M-20 8C-5-20 25-18 24 8C22 32-12 38-20 8Z" fill="#FED7AA"/></g><circle class="bubble" cx="690" cy="58" r="9" fill="#FDBA74"/>
+</svg>

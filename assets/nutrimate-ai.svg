@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="180" viewBox="0 0 900 180">
+  <style>.float{animation:float 3s ease-in-out infinite}.ring{animation:ring 6s linear infinite;transform-origin:790px 90px}.data{animation:data 2.4s ease-in-out infinite}@keyframes float{50%{transform:translateY(-10px)}}@keyframes ring{to{transform:rotate(360deg)}}@keyframes data{50%{opacity:.35}}</style>
+  <rect width="900" height="180" rx="16" fill="#0D2118"/><path d="M0 180C170 120 270 170 430 115S720 165 900 70V180Z" fill="#163B2B" opacity=".75"/>
+  <circle cx="790" cy="90" r="58" fill="#102F22" stroke="#67C587" stroke-width="3"/>
+  <g class="ring"><circle cx="790" cy="32" r="7" fill="#A7F3D0"/><circle cx="790" cy="148" r="5" fill="#67C587"/></g>
+  <g class="float"><text x="55" y="76" font-family="Arial" font-size="38" font-weight="700" fill="#ECFDF5">Nutrimate-AI</text><text x="58" y="112" font-family="Arial" font-size="17" fill="#A7F3D0">AI nutrition • profile • macros • meal planning</text></g>
+  <g class="data" fill="#67C587"><rect x="62" y="135" width="85" height="5" rx="2"/><rect x="155" y="135" width="55" height="5" rx="2"/><rect x="218" y="135" width="105" height="5" rx="2"/></g>
+</svg>
